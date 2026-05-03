@@ -281,8 +281,7 @@ const char* morseTable[] = {
 
 ** 9. Practical Video (實作影片)
 
-zh-ver: https://youtu.be/YQSUlGtsHOU
-en-ver: https://youtu.be/x7MMNjl5Rog
+zh-ver: https://youtu.be/YQSUlGtsHOU | en-ver: https://youtu.be/x7MMNjl5Rog
 
 ---
 
