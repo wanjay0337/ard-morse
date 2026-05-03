@@ -279,4 +279,11 @@ const char* morseTable[] = {
 
 ---
 
+** 9. Practical Video (實作影片)
+
+zh-ver: https://youtu.be/YQSUlGtsHOU
+en-ver: https://youtu.be/x7MMNjl5Rog
+
+---
+
 *實驗平台：Arduino Uno R3 + Quansheng UV-K5*
